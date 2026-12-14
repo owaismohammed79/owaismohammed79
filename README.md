@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mohammed Owais</h1>
-<h3 align="center">If something bugs me, I code a fix. If it helps you, even better.</h3>
+<h3 align="center">Building meaningful products, from zero to one.</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=owaismohammed79&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
